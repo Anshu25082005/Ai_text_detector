@@ -1,0 +1,11 @@
+To run this project:
+
+1. Open a new terminal.
+2. Navigate to the `backend` folder: `cd backend`
+3. Install the dependencies: `pip install -r requirements.txt`
+4. Run the Python server: `python app.py`
+
+Once the server is running on http://127.0.0.1:5000 :
+1. Open the `frontend` folder in your file explorer.
+2. Double click on `index.html` to open it in your browser.
+3. Paste text and click "Analyze Now" to see the project working!

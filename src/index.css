@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-surface: #0d0d0d;
+  --color-primary: #00f2ff;
+  --color-secondary: #7000ff;
+  --color-success: #00ff88;
+  --color-danger: #ff0055;
+  --color-warning: #ffaa00;
+  
+  --font-sans: 'Inter', 'Outfit', system-ui, sans-serif;
+  
+  --shadow-lumina: 0 0 20px rgba(0, 242, 255, 0.15);
+  --shadow-plasma: 0 0 25px rgba(112, 0, 255, 0.2);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-zinc-100 antialiased;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+}
+
+.glass {
+  @apply bg-zinc-900/50 backdrop-blur-xl border border-white/5;
+}
+
+.glass-hover {
+  @apply hover:bg-zinc-800/60 transition-all duration-300;
+}
+
+@layer components {
+  .neo-btn {
+    @apply relative px-6 py-2.5 rounded-lg font-medium transition-all duration-300 overflow-hidden;
+  }
+  
+  .neo-btn-primary {
+    @apply bg-primary text-black hover:shadow-lumina hover:scale-[1.02] active:scale-95;
+  }
+  
+  .neo-btn-secondary {
+    @apply bg-zinc-900/50 backdrop-blur-xl border border-white/5 text-white hover:bg-white/10;
+  }
+
+  .neon-text-cyan {
+    @apply text-primary drop-shadow-[0_0_8px_rgba(0,242,255,0.5)];
+  }
+  
+  .neon-text-purple {
+    @apply text-secondary drop-shadow-[0_0_8px_rgba(112,0,255,0.5)];
+  }
+}
+
+
+
+/* Custom scrollbar for that premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full hover:bg-primary/50 transition-colors;
+}

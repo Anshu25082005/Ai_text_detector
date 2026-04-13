@@ -1,0 +1,7 @@
+Flask
+flask-cors
+scikit-learn
+pandas
+gunicorn
+psycopg2-binary
+Flask-SQLAlchemy
